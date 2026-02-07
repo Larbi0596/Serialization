@@ -1,0 +1,15 @@
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.AssemblyInfoInputs.cache
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.AssemblyInfo.cs
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.csproj.CoreCompileInputs.cache
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.sourcelink.json
+C:\Users\14383\Desktop\Serialization\SerializationLab\bin\Debug\net9.0\SerializationLab.exe
+C:\Users\14383\Desktop\Serialization\SerializationLab\bin\Debug\net9.0\SerializationLab.deps.json
+C:\Users\14383\Desktop\Serialization\SerializationLab\bin\Debug\net9.0\SerializationLab.runtimeconfig.json
+C:\Users\14383\Desktop\Serialization\SerializationLab\bin\Debug\net9.0\SerializationLab.dll
+C:\Users\14383\Desktop\Serialization\SerializationLab\bin\Debug\net9.0\SerializationLab.pdb
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.dll
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\refint\SerializationLab.dll
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.pdb
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\SerializationLab.genruntimeconfig.cache
+C:\Users\14383\Desktop\Serialization\SerializationLab\obj\Debug\net9.0\ref\SerializationLab.dll
